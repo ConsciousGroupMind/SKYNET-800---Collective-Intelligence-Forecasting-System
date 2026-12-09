@@ -75,7 +75,7 @@ Supply chain trees show how events alternate: after the “general” event, a d
 ![NEWS AND LIMBS + MIRROR](images/Screenshot%202026-12-09%20144554.png)
 
 ### NEWS AND LIMBS + MIRROR
-
+The program can collect RSS news into a database, for example, so that you can monitor news supply chains. The program includes manual input of trends, limbs, and the mirror world. However, the automatic recording of trends can store about 2 million trends, approximately over 2 years. The graph is a set of all the construction options that the program generates automatically. For the angular system to work correctly, you need to set up the limbs and the mirror world for three animals with the same ID.
 
 ![ENTRANCE](images/Screenshot%202026-12-09%20143640.png)
 
