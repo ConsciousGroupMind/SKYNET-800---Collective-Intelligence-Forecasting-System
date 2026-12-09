@@ -10,6 +10,8 @@ The code has made the collective mind controllable and predictable - there's no 
 The **SKYNET‑800** project is at the stage of **active automation**.  
 We are not writing "temporary code" — we are building the foundation for a **future powerful analytical system** that must work with huge volumes of data in real time.
 
+The project is constantly evolving — significant changes may be made to the project description and code, which means the current state may reflect only another transition to something new, but still with an element of achieving some kind of progress.
+
 ---
 
 ### 🗄️ Migration to ClickHouse
