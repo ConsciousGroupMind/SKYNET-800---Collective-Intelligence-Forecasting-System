@@ -80,7 +80,7 @@ The program can collect RSS news into a database, for example, so that you can m
 ![ENTRANCE](images/Screenshot%202026-12-09%20143640.png)
 
 ### ENTRANCE
-
+The separation of the three timeframes is the main function that aligns everything with the scale grid. In this case, the three timeframes resulted in an average timeframe of 110 minutes. However, the main calculation of the separation is displayed in the event log; in the screenshot, the bar status shows only what forms the angle — for example, for ID 12, it’s 35.1 degrees, which perfectly hit the very heart of the scale grid, so its strength hasn’t changed and it shows the correct price target. It is precisely for the angle that this calculation procedure for the departure is needed; the remaining error from the actual value is calculated in the “Greek” function (in the event log), which calculates the remainder depending on the angle and how the force potential diverges with the signal time.
 
 ![SUPERPOSITION ANGLE](images/Screenshot%202026-12-09%20144308.png)
 
