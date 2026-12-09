@@ -34,7 +34,7 @@ However, the **final build will not appear immediately**, because development re
 
 ---
 
-### 1. Python & ClickHouse
+### Python & ClickHouse
 
 The author develops and tests this code **exclusively on Windows**.
 
@@ -43,13 +43,4 @@ The author develops and tests this code **exclusively on Windows**.
 
 > **For any other OS (Linux, macOS, WSL) or installation issues** — please ask **DeepSeek** (free) to guide you. The author does not provide support for local environment setup.
 
----
 
-### 2. Dependencies (Python packages)
-This command will install all the libraries used in the code — they are listed in the requirements.txt
-
-cmd /k pip install -r requirements.txt
-
-Important: on your machine, they may not install perfectly — due to Python version, system architecture, or conflicts with existing packages.
-
-We do NOT provide a fixed guide for installing dependencies — because every system is different.
