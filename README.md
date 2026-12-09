@@ -33,9 +33,6 @@ However, the **final build will not appear immediately**, because development re
 
 **⚠️ CRITICAL: This project runs ONLY on Python 3.11 and ClickHouse 18.16.1.**
 
-- Python 3.12 or higher — **will NOT work**.
-- We will NEVER migrate to newer versions. This is a strict, permanent requirement.
-
 ### SCREENSHOTS
 
 
