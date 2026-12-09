@@ -45,7 +45,7 @@ However, the **final build will not appear immediately**, because development re
 
 ![EVENT JOURNAL](images/Screenshot%202026-12-09%20143042.png)
 
-
+Signal 22 is not a financial recommendation and is shown only as an example; the system is currently being tuned using historical data and does not guarantee forecasts.
 
 ![TREE DECORATIONS](images/Screenshot%202026-12-09%20143727.png)
 
