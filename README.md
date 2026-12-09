@@ -44,6 +44,7 @@ However, the **final build will not appear immediately**, because development re
 ### CHAIN OF DELIVERIES ("supply chains")
 The program collects chains of events that are connected by passages and continue past events. News can also be traced in these chains — it’s noticeable how some events echo and give rise to others with some kind of power potential.
 
+
 ![EVENT JOURNAL](images/Screenshot%202026-12-09%20143042.png)
 
 ### EVENT JOURNAL
