@@ -31,12 +31,3 @@ However, the **final build will not appear immediately**, because development re
 
 - Python 3.12 or higher — **will NOT work**.
 - We will NEVER migrate to newer versions. This is a strict, permanent requirement.
-
----
-
-### Python & ClickHouse
-
-The author develops and tests this code **exclusively on Windows**.
-
-- Install **Python 3.11** (from python.org).
-- Install **ClickHouse 18.16.1**.
