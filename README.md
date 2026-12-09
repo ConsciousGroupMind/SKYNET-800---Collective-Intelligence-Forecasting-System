@@ -36,41 +36,50 @@ However, the **final build will not appear immediately**, because development re
 - Python 3.12 or higher — **will NOT work**.
 - We will NEVER migrate to newer versions. This is a strict, permanent requirement.
 
-### Screenshots
+## Screenshots
 
 
 ![CHAIN OF DELIVERIES](images/Screenshot%202026-12-09%20144203.png)
 
+### CHAIN OF DELIVERIES
 
 
 ![EVENT JOURNAL](images/Screenshot%202026-12-09%20143042.png)
 
+### EVENT JOURNAL
 Signal 22 is not a financial recommendation and is shown only as an example; the system is currently being tuned using historical data and does not guarantee forecasts.
 
 ![TREE DECORATIONS](images/Screenshot%202026-12-09%20143727.png)
 
+### TREE DECORATIONS
 
 
 ![NEWS AND LIMBS + MIRROR](images/Screenshot%202026-12-09%20144554.png)
 
+### NEWS AND LIMBS + MIRROR
 
 
 ![ENTRANCE](images/Screenshot%202026-12-09%20143640.png)
 
+### ENTRANCE
 
 
 ![SUPERPOSITION ANGLE](images/Screenshot%202026-12-09%20144308.png)
 
+### SUPERPOSITION ANGLE
 
 
 ![POWER: LIMBS + MIRROR](images/Screenshot%202026-12-09%20144401.png)
 
+### POWER: LIMBS + MIRROR
 
 
 ![SBERBANK](images/Screenshot%202026-12-09%20144924.png)
 
+### SBERBANK
 
 
 ![GRAPH BREAKS](images/Screenshot%202026-12-09%20144838.png)
 
+### GRAPH BREAKS
 
