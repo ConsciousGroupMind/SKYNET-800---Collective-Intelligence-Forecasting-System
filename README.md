@@ -85,7 +85,7 @@ The separation of the three timeframes is the main function that aligns everythi
 ![SUPERPOSITION ANGLE](images/Screenshot%202026-12-09%20144308.png)
 
 ### SUPERPOSITION ANGLE
-
+To correctly calculate the spacing between timeframes, you need to determine the superposition angle of the main DCM formula — not the trend itself, but the limbs and the mirror image. The formula for the trend is calculated separately and generates a signal, after which the final correction for the scale spacing is applied.
 
 ![POWER: LIMBS + MIRROR](images/Screenshot%202026-12-09%20144401.png)
 
