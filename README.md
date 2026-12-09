@@ -35,3 +35,42 @@ However, the **final build will not appear immediately**, because development re
 
 - Python 3.12 or higher — **will NOT work**.
 - We will NEVER migrate to newer versions. This is a strict, permanent requirement.
+
+### Screenshots
+
+
+![CHAIN OF DELIVERIES](images/Screenshot%202026-12-09%20144203.png)
+
+
+
+![EVENT JOURNAL](images/Screenshot%202026-12-09%20143042.png)
+
+
+
+![TREE DECORATIONS](images/Screenshot%202026-12-09%20143727.png)
+
+
+
+![NEWS AND LIMBS + MIRROR](images/Screenshot%202026-12-09%20144554.png)
+
+
+
+![ENTRANCE](images/Screenshot%202026-12-09%20143640.png)
+
+
+
+![SUPERPOSITION ANGLE](images/Screenshot%202026-12-09%20144308.png)
+
+
+
+![POWER: LIMBS + MIRROR](images/Screenshot%202026-12-09%20144401.png)
+
+
+
+![SBERBANK](images/Screenshot%202026-12-09%20144924.png)
+
+
+
+![GRAPH BREAKS](images/Screenshot%202026-12-09%20144838.png)
+
+
