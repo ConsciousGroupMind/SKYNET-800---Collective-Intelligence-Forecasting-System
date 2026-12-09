@@ -12,6 +12,8 @@ We are not writing "temporary code" — we are building the foundation for a **f
 
 The project is constantly evolving — significant changes may be made to the project description and code, which means the current state may reflect only another transition to something new, but still with an element of achieving some kind of progress.
 
+Sometimes, even large‑scale updates to the description and the code itself may occur, but without any changes to the main idea, because the core framework of the project is already in place.
+
 ---
 
 ### 🗄️ Migration to ClickHouse
