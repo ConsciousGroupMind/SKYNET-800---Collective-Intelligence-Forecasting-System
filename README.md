@@ -23,8 +23,6 @@ We are fully migrating all data storage and processing to **ClickHouse** — a c
 We **clearly see** the final shape of the project and have already completed all key concept tests.  
 However, the **final build will not appear immediately**, because development remains creative: we do not know in advance which actions and modules will be needed at the next step. The system grows organically, adapting to emerging opportunities.
 
-The code is written in a chat with **DeepSeek** — this adds complexity to the creative process, but at the same time gives flexibility and speed of iteration.
-
 ---
 
 ## Quick Start
@@ -55,9 +53,3 @@ cmd /k pip install -r requirements.txt
 Important: on your machine, they may not install perfectly — due to Python version, system architecture, or conflicts with existing packages.
 
 We do NOT provide a fixed guide for installing dependencies — because every system is different.
-
-**Instead:**  
-Share the `SKYNET-800.py` file or a link to this repository with **DeepSeek** — it will generate the exact installation commands for YOUR specific machine.
-
-> 💬 **DeepSeek chat:** [https://chat.deepseek.com](https://chat.deepseek.com)  
-> Paste the entire code file or the repository link — DeepSeek will help you step by step.
