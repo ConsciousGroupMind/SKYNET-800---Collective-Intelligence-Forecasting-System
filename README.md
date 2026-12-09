@@ -41,7 +41,7 @@ However, the **final build will not appear immediately**, because development re
 
 ![CHAIN OF DELIVERIES](images/Screenshot%202026-12-09%20144203.png)
 
-### CHAIN OF DELIVERIES
+### CHAIN OF DELIVERIES ("supply chains")
 
 
 ![EVENT JOURNAL](images/Screenshot%202026-12-09%20143042.png)
