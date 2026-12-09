@@ -90,7 +90,7 @@ To correctly calculate the spacing between timeframes, you need to determine the
 ![POWER: LIMBS + MIRROR](images/Screenshot%202026-12-09%20144401.png)
 
 ### POWER: LIMBS + MIRROR
-
+The extremities and the mirror‑world precisely shape the potential strength of the signal over time.
 
 ![SBERBANK](images/Screenshot%202026-12-09%20144924.png)
 
