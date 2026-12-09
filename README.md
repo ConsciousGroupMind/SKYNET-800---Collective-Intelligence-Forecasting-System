@@ -40,7 +40,3 @@ The author develops and tests this code **exclusively on Windows**.
 
 - Install **Python 3.11** (from python.org).
 - Install **ClickHouse 18.16.1**.
-
-> **For any other OS (Linux, macOS, WSL) or installation issues** — please ask **DeepSeek** (free) to guide you. The author does not provide support for local environment setup.
-
-
