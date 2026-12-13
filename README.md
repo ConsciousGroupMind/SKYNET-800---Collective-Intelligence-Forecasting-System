@@ -97,7 +97,9 @@ The extremities and the mirror‑world precisely shape the potential strength of
 ### SBERBANK GRAPH BREAKS
 The program can work with any charts, for example, “Sberbank,” but as it turned out, Sberbank has a lot of gaps, unlike Bitcoin, which has no time gaps — and for the signals to work, you just need to take the gaps into account, and then Sberbank basically falls into the signals just like Bitcoin. That is, any timeframes and charts can, in principle, be displayed on the required scale grid automatically.
 
-### CLICKHOUSE AUTOMATION ROADMAP (This analysis was performed by the AI Qwen 3.8-Max):
+### CLICKHOUSE AUTOMATION ROADMAP 
+
+(This analysis was performed by the AI Qwen 3.8-Max):
 
 The Project Through the Author's Eyes
 
