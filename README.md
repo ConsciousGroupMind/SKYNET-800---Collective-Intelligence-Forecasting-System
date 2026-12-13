@@ -70,22 +70,23 @@ The final formula converges to 35.10°, which follows from the scale lattice not
 ### TREE DECORATIONS
 Supply chain trees show how events alternate: after the “general” event, a dog usually follows, after the dog comes a cat, and after the cat is a manul; if at some point two animals appear together, they form a “general” event with good power potential. Edges can branch out from a single signal; for example, if a dog has triggered at least once after a general event, it will usually happen again; if the time trend is reduced or increased, this is called “pinging”.
 
-![NEWS AND LIMBS + MIRROR](images/Screenshot%202026-12-09%20144554.png)
+![NEWS AND LIMBS + MIRROR](images/Screenshot%202026-12-13%20164207.png)
 
 ### NEWS AND LIMBS + MIRROR
 The program can collect RSS news into a database, for example, so that you can monitor news supply chains. The program includes manual input of trends, limbs, and the mirror world. However, the automatic recording of trends can store about 2 million trends, approximately over 2 years. The graph is a set of all the construction options that the program generates automatically. For the angular system to work correctly, you need to set up the limbs and the mirror world for three animals with the same ID.
 
-![ENTRANCE](images/Screenshot%202026-12-09%20143640.png)
+![ENTRANCE](images/Screenshot%202026-12-13%20164117.png)
 
 ### ENTRANCE
 The separation of the three timeframes is the main function that aligns everything with the scale grid. In this case, the three timeframes resulted in an average timeframe of 110 minutes. However, the main calculation of the separation is displayed in the event log; in the screenshot, the bar status shows only what forms the angle — for example, for ID 12, it’s 35.1 degrees, which perfectly hit the very heart of the scale grid, so its strength hasn’t changed and it shows the correct price target. It is precisely for the angle that this calculation procedure for the departure is needed; the remaining error from the actual value is calculated in the “Greek” function (in the event log), which calculates the remainder depending on the angle and how the force potential diverges with the signal time.
 
-![SUPERPOSITION ANGLE](images/Screenshot%202026-12-09%20144308.png)
+![SUPERPOSITION ANGLE](images/Screenshot%202026-12-13%20164028.png)
+![ANGLE](images/Screenshot%202026-12-13%20164037.png)
 
 ### SUPERPOSITION ANGLE
 To correctly calculate the spacing between timeframes, you need to determine the superposition angle of the main DCM formula — not the trend itself, but the limbs and the mirror image. The formula for the trend is calculated separately and generates a signal, after which the final correction for the scale spacing is applied.
 
-![POWER: LIMBS + MIRROR](images/Screenshot%202026-12-09%20144401.png)
+![POWER: LIMBS + MIRROR](images/Screenshot%202026-12-13%20163926.png)
 
 ### POWER: LIMBS + MIRROR
 The extremities and the mirror‑world precisely shape the potential strength of the signal over time.
